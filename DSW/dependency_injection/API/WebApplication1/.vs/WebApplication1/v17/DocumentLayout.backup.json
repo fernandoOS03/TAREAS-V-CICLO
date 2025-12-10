@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\repositories\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:repositories\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\api\\webapplication1\\services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3FA973-9E97-472C-9BBB-38535F1504D5}|WebApplication1.csproj|solutionrelative:services\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 189,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Repositories\\IProductService.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProductService.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Repositories\\IProductService.cs",
+              "RelativeToolTip": "Repositories\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:16:21.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Models\\Supplier.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Supplier.cs",
+              "RelativeToolTip": "Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:59:47.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:59:43.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:59:43.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T13:57:06.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:54:16.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:51:13.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:50:48.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:50:42.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SupplierService.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\SupplierService.cs",
+              "RelativeDocumentMoniker": "Services\\SupplierService.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\API\\WebApplication1\\Services\\SupplierService.cs",
+              "RelativeToolTip": "Services\\SupplierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:50:34.392Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
