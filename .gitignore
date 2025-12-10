@@ -18,7 +18,6 @@ buildNumber.properties
 bin/
 
 # --- Visual Studio Code ---
-.vscode/
 # Ignorar historial local de VS Code si usas extensiones de historial
 .history/
 
@@ -56,3 +55,5 @@ Desktop.ini
 # --- Spring Boot DevTools ---
 # Ignorar archivos de reinicio automático si se generan localmente
 .spring-boot-devtools.properties
+config.bat
+node_modules

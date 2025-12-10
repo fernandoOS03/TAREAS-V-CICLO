@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\consumir_servicios\\webapplication1\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\consumir_servicios\\webapplication1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|d:\\sts_work_space\\tareas-v-ciclo\\dsw\\dependency_injection\\consumir_servicios\\webapplication1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0FD82A3-A2E2-4D5E-987E-CD7382DA50EA}|WebApplication1.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 189,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Models\\Supplier.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Models\\Supplier.cs",
+              "RelativeToolTip": "Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:26:20.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:26:18.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\sts_work_space\\TAREAS-V-CICLO\\DSW\\dependency_injection\\CONSUMIR_SERVICIOS\\WebApplication1\\Controllers\\ProductController.cs*",
+              "RelativeToolTip": "Controllers\\ProductController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:18:03.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
